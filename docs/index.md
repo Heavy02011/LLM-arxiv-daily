@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.14
+## Updated on 2026.12.21
 ## Path Planning
 
 | Publish Date | Title | Authors | PDF | Code |
